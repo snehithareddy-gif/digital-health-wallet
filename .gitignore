@@ -1,0 +1,9 @@
+node_modules/
+.vscode/
+.env
+AppData/
+# Ignore database
+backend/healthwallet.db
+
+# Ignore uploaded files
+backend/uploads/
